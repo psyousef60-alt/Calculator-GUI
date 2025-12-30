@@ -1,0 +1,15 @@
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\bin\Debug\Calculator.exe.config
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\bin\Debug\Calculator.exe
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\bin\Debug\Calculator.pdb
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.Form1.resources
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.exe
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.pdb
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.exe.config
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\bin\Debug\Calculator.exe.manifest
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\bin\Debug\Calculator.application
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.exe.manifest
+C:\Users\LENOVO\Documents\Delta AI Level.1semster.1\Introduction to Computer Systems\Project\Project_Calculator\Calculator\obj\Debug\Calculator.application
